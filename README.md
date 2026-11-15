@@ -54,14 +54,17 @@ Stay tuned!
 If you find our work useful in your research, please consider citing our paper:
 
 ```bibtex
-@misc{fang2026c2fxnet,
-  title={C2FXNet: Coarse-to-Fine Scene Expert for Unified Object Detection across Adverse Weather},
-  author={Tianle Fang and Zhenbing Liu and Chong Yin and Bolun Li and Haoxiang Lu},
-  year={2026},
-  eprint={2609.25693},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2609.25693}
+@inproceedings{fang2026c2fxnet,
+author = {Fang, Tianle and Liu, Zhenbing and Yin, Chong and Li, Bolun and Lu, Haoxiang},
+title = {C2FXNet: Coarse-to-Fine Scene Expert for Unified Object Detection across Adverse Weather},
+year = {2026},
+address = {New York, NY, USA},
+booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+pages = {1890–1899},
+numpages = {10},
+keywords = {object detection in adverse weather, unified multi-scene detection, scene-aware mixture-of-experts, vision language models},
+location = {Rio de Janeiro, Brazil},
+series = {MM '26}
 }
 ```
 
