@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local credentials and environment settings
+.env
+.env.*
+*.pem
+*.key
+
+# Inputs, weights and experiment output
+data/
+datasets/
+model_data/*
+!model_data/classes.txt
+!model_data/yolo_anchors.txt
+weights/
+checkpoints/
+outputs/
+runs/
+logs/
+results/
+wandb/
+*.jsonl
+*.log
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+*.zip
+*.tar*
+events.out.tfevents.*
